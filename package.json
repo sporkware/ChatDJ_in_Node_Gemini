@@ -1,0 +1,18 @@
+  {
+    "name": "promptdj-proxy",
+    "version": "1.0.0",
+    "description": "API proxy server for PromptDJ",
+    "main": "server.js",
+    "type": "module",
+    "scripts": {
+      "build": "esbuild index.tsx --bundle --outfile=index.js",
+      "start": "npm run build && node server.js"
+    },
+    "dependencies": {
+      "@google/genai": "^1.0.0",
+      "esbuild": "^0.21.4",
+      "express": "^4.19.2",
+      "express-ws": "^5.0.2",
+      "lit": "^3.3.0"
+    }
+  }

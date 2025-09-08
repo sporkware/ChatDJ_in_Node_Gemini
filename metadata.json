@@ -1,0 +1,6 @@
+{
+  "name": "PromptDJ Lyria",
+  "description": "Generate music in real-time with Lyria.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
