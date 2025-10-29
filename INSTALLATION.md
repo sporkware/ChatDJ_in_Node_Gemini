@@ -90,13 +90,30 @@ Once connected, run the following commands.
 
 ## Step 4: Start the Application with PM2
 
-1.  **Start the Server:**
-    This command tells PM2 to use `npm` to run the `start` script defined in your `package.json`. This script now automatically builds the frontend code before starting the server. Replace `your_gemini_api_key` with your actual key.
+1.  **Create a `.env` file for your environment variables:**
+    Copy the example file to a new `.env` file.
     ```bash
-    API_KEY="your_gemini_api_key" pm2 start npm --name "promptdj" -- start
+    cp .env.example .env
     ```
 
-2.  **Verify the App is Running:**
+2.  **Add your API key to the `.env` file:**
+    Open the file with a text editor like `nano` and add your key.
+    ```bash
+    nano .env
+    ```
+    Edit the file to look like this, replacing `your_gemini_api_key` with your actual key:
+    ```
+    GEMINI_API_KEY="your_gemini_api_key"
+    ```
+    Save the file and exit (`Ctrl+X`, then `Y`, then `Enter`).
+
+3.  **Start the Server:**
+    This command tells PM2 to use `npm` to run the `start` script defined in your `package.json`. The server will automatically load the `GEMINI_API_KEY` from the `.env` file.
+    ```bash
+    pm2 start npm --name "promptdj" -- start
+    ```
+
+4.  **Verify the App is Running:**
     ```bash
     pm2 list
     ```

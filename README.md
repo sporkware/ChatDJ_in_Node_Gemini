@@ -12,9 +12,28 @@ View your app in AI Studio: https://ai.studio/apps/drive/1bfWEze6IBfrpcWSD13oQOx
 
 **Prerequisites:**  Node.js
 
+1.  **Install dependencies:**
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+    ```bash
+    npm install
+    ```
+
+2.  **Set up your environment variables:**
+
+    Create a `.env` file by copying the example file:
+
+    ```bash
+    cp .env.example .env
+    ```
+
+    Open the `.env` file and add your Gemini API key:
+
+    ```
+    GEMINI_API_KEY="YOUR_API_KEY"
+    ```
+
+3.  **Run the app:**
+
+    ```bash
+    npm start
+    ```

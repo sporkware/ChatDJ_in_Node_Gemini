@@ -24,12 +24,12 @@ expressWs(app, server);
 // The Lyria model for realtime generation.
 const LYRIA_MODEL = 'lyria';
 
-if (!process.env.API_KEY) {
-  throw new Error('API_KEY environment variable is not set.');
+if (!process.env.GEMINI_API_KEY) {
+  throw new Error('GEMINI_API_KEY environment variable is not set.');
 }
 
 const ai = new GoogleGenAI({
-  apiKey: process.env.API_KEY,
+  apiKey: process.env.GEMINI_API_KEY,
 });
 
 // Serve the static frontend files from the current directory.
